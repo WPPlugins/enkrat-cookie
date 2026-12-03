@@ -1,0 +1,1424 @@
+# Copyright (C) 2026 ENKRAT
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Enkrat Cookie 1.2.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/enkrat-cookie\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-20T10:11:54+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: enkrat-cookie\n"
+
+#. Plugin Name of the plugin
+#: enkrat-cookie.php
+msgid "Enkrat Cookie"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: enkrat-cookie.php
+msgid "https://enkrat.com/ek-cookie/"
+msgstr ""
+
+#. Description of the plugin
+#: enkrat-cookie.php
+msgid "Cookie consent banner for GDPR and Russian 152-FZ: granular consent by category and blocking of analytics, ads and embeds until consent."
+msgstr ""
+
+#. Author of the plugin
+#: enkrat-cookie.php
+msgid "ENKRAT"
+msgstr ""
+
+#. Author URI of the plugin
+#: enkrat-cookie.php
+msgid "https://enkrat.com/"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:121
+msgid "Settings"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:143
+msgid "Need help with your site? ENKRAT studio"
+msgstr ""
+
+#. translators: 1: plugin version, 2: studio name linked to its website.
+#: includes/class-enkrat-cookie-admin.php:164
+#, php-format
+msgid "Enkrat Cookie %1$s is developed by %2$s, a web development studio."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:189
+msgid "No privacy policy page is selected. Data protection laws require a published privacy policy, and the banner must link to it."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:191
+msgid "Choose a page"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:224
+msgid "Cookie consent banner and consent log"
+msgstr ""
+
+#. translators: %s: studio name linked to its website.
+#: includes/class-enkrat-cookie-admin.php:230
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:243
+msgid "Video review, 10 min"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:246
+#: includes/class-enkrat-cookie-admin.php:495
+msgid "Preview on site"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:253
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:273
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:274
+msgid "If the site uses a caching plugin, clear the cache after saving."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:302
+msgid "WordPress websites from scratch"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:303
+msgid "Website maintenance and technical support"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:304
+msgid "Improvements for existing sites"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:305
+msgid "Analytics, cookie consent and privacy setup"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:312
+msgid "Need help with your website?"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:313
+msgid "Enkrat Cookie is a free plugin by ENKRAT, a web development studio. We build and support websites and help businesses with analytics and data protection compliance."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:319
+msgid "Discuss your project"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:320
+msgid "The plugin is free. If it saves you time, recommend it to colleagues."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:329
+#: includes/class-enkrat-cookie-admin.php:575
+msgid "Mode"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:332
+#: includes/class-enkrat-cookie-admin.php:1358
+msgid "Consent by category"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:333
+msgid "Visitors choose what to allow. Analytics and advertising do not load until they allow them."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:334
+msgid "Recommended"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:337
+#: includes/class-enkrat-cookie-admin.php:1359
+msgid "Notice only"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:338
+msgid "The banner informs visitors about cookies and has a single “Got it” button. Nothing is blocked: suitable for sites without analytics and ads."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:341
+msgid "By country"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:342
+msgid "Follows the law of the visitor’s country: consent where the law requires it (the EU, Russia and others), a notice where informing is enough, no banner where there is no such law. The rules can be changed."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:349
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:350
+msgid "Plugin enabled"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:350
+msgid "When disabled, the plugin shows no banner, blocks nothing and does not output tracking codes."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:353
+msgid "Storing the choice"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:354
+msgid "Choice lifetime, days"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:354
+msgid "When it expires, the banner is shown to the visitor again. From 1 to 730 days."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:357
+msgid "Ask all visitors for consent again"
+msgstr ""
+
+#. translators: %d: current revision number of the consent settings.
+#: includes/class-enkrat-cookie-admin.php:360
+#, php-format
+msgid "Check this if you changed the policy, the categories or the list of services: choices saved by visitors will no longer be valid. Current revision: %d."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:367
+msgid "Consent log"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:367
+msgid "Proves that consent was obtained: the site owner must be able to demonstrate it (GDPR Art. 7(1)). IP address, browser and visitor ID are not stored."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:368
+msgid "Keep a consent log"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:369
+msgid "Keep records for, days"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:369
+msgid "Old records are deleted automatically once a day. Use the same period as in your privacy policy."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:372
+msgid "“Cookie settings” button or link"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:372
+msgid "Visitors use it to change or withdraw consent. Add it to the footer or a menu in any of these ways:"
+msgstr ""
+
+#. translators: 1: shortcode, 2: the same shortcode with a caption.
+#: includes/class-enkrat-cookie-admin.php:376
+#, php-format
+msgid "a round button with a cookie icon, like the floating one: the %1$s shortcode, or %2$s with a caption;"
+msgstr ""
+
+#. translators: %s: shortcode.
+#: includes/class-enkrat-cookie-admin.php:381
+#, php-format
+msgid "the %s shortcode in a widget or a Shortcode block;"
+msgstr ""
+
+#. translators: %s: link URL.
+#: includes/class-enkrat-cookie-admin.php:383
+#, php-format
+msgid "a “Custom link” menu item with the URL %s;"
+msgstr ""
+
+#. translators: 1: CSS class, 2: HTML attribute.
+#: includes/class-enkrat-cookie-admin.php:386
+#, php-format
+msgid "any button or text in a page builder with the %1$s class or the %2$s attribute;"
+msgstr ""
+
+#. translators: %s: PHP code.
+#: includes/class-enkrat-cookie-admin.php:391
+#, php-format
+msgid "in a theme template: %s."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:398
+msgid "Link text"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:419
+msgid "European Union"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:420
+msgid "European Economic Area"
+msgstr ""
+
+#. translators: %d: number of countries not listed.
+#: includes/class-enkrat-cookie-admin.php:429
+#, php-format
+msgid "and %d more"
+msgstr ""
+
+#. translators: %s: banner mode.
+#: includes/class-enkrat-cookie-admin.php:431
+#, php-format
+msgid "by law: %s"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:432
+msgid "no personal data law"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:433
+msgid "Groups of countries"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:434
+msgid "Countries"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:435
+msgid "— Choose a country —"
+msgstr ""
+
+#. translators: 1: time zone such as Europe/Berlin, 2: banner mode.
+#: includes/class-enkrat-cookie-admin.php:437
+#, php-format
+msgid "Your device time zone is %1$s. With the saved rules you get “%2$s”."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:443
+msgid "Rules by country"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:444
+msgid "The country is determined by the time zone of the visitor’s device. There are no requests to third-party services, and page caching keeps working."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:449
+msgid "Choose the mode by the law of the visitor’s country"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:450
+msgid "The lists are compiled from the laws of every country as of October 2026 and are updated with the plugin. Laws that are adopted but not yet in force switch on by themselves on their effective date."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:454
+msgid "The law requires consent before analytics and advertising run."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:455
+msgid "The law only requires informing the visitor."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:472
+msgid "Exceptions"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:473
+msgid "Your own mode for individual countries. An exception overrides the law."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:483
+msgid "+ Add a country"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:495
+msgid "Shows the banner the way visitors from countries with this mode see it."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:496
+msgid "If the browser hides its time zone (Tor Browser, strict anti-fingerprinting settings), the strictest of the modes in use applies."
+msgstr ""
+
+#. translators: %d: number of countries.
+#: includes/class-enkrat-cookie-admin.php:517
+#, php-format
+msgid "%d country"
+msgid_plural "%d countries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-enkrat-cookie-admin.php:526
+msgid "Countries without a personal data law"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:527
+msgid "All countries"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:542
+msgid "Show all"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:572
+msgid "Country"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:577
+msgid "Remove"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:600
+msgid "Texts you leave unchanged follow the site language and are translated automatically. An edited text is shown exactly as written."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:602
+msgid "Banner"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:603
+#: includes/class-enkrat-cookie-admin.php:647
+msgid "Title"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:606
+msgid "Text in consent mode"
+msgstr ""
+
+#. translators: %s: list of allowed HTML tags.
+#: includes/class-enkrat-cookie-admin.php:609
+#, php-format
+msgid "Allowed tags: %s. Do not write “by continuing to use the site you agree”: silence and inactivity are not consent."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:614
+msgid "Text in notice mode"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:616
+msgid "“Accept all” button"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:617
+msgid "Reject button"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:618
+msgid "Settings button"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:619
+msgid "Button in notice mode"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:623
+msgid "Documents"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:623
+msgid "Links are shown under the banner text and in the settings window."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:625
+msgid "Privacy policy page not found. Select it below or set it in Settings → Privacy."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:628
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:628
+msgid "— From Settings → Privacy —"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:629
+msgid "Privacy policy link text"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:630
+msgid "Cookie policy"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:630
+#: includes/class-enkrat-cookie-admin.php:632
+msgid "— Do not show —"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:631
+msgid "Cookie policy link text"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:632
+#: includes/class-enkrat-cookie-settings.php:228
+msgid "Consent to personal data processing"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:633
+msgid "Consent link text"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:635
+msgid "For visitors from Russia: since 1 September 2025 consent to personal data processing must be a separate document, not part of the privacy policy (Art. 9 of Federal Law 152-FZ). Publish its text on a separate page and select it here."
+msgstr ""
+
+#. translators: %s: shortcode.
+#: includes/class-enkrat-cookie-admin.php:640
+#, php-format
+msgid "The %s shortcode on the cookie policy page shows a table of the site’s cookies with lifetimes. It updates itself, the list is on the Advanced tab."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:646
+msgid "Settings window"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:648
+msgid "Intro"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:649
+msgid "Save button"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:652
+msgid "Video and map placeholder"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:652
+msgid "Shown instead of a blocked video or map when embedded content blocking is enabled."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:653
+msgid "Text"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:654
+msgid "Button"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:664
+#: includes/class-enkrat-cookie-admin.php:726
+msgid "Position"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:666
+msgid "Card on the left"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:667
+msgid "Card on the right"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:668
+msgid "Bar at the bottom"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:672
+msgid "Style"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:674
+msgid "Light"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:675
+msgid "Dark"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:676
+msgid "Match the system"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:681
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:686
+msgid "Pick a color"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:688
+msgid "Color of buttons and switches. If the color is hard to read in the dark theme, the banner picks a contrasting one automatically."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:693
+msgid "Corner radius"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:694
+msgid "None"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:695
+msgid "Small"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:696
+msgid "Medium"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:697
+msgid "Large"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:699
+msgid "Font"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:700
+msgid "System font"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:701
+msgid "Same as the site"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:703
+msgid "Buttons"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:704
+msgid "Equal"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:705
+msgid "Highlight “Accept all”"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:708
+msgid "Equal buttons are the safe choice: refusing is as easy as accepting, so consent is easier to defend as freely given (GDPR Art. 7)."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:709
+msgid "Cookie icon in the banner title"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:713
+msgid "Floating button"
+msgstr ""
+
+#. translators: %s: shortcode.
+#: includes/class-enkrat-cookie-admin.php:716
+#, php-format
+msgid "A small button at the bottom of the screen, shown after the visitor has made a choice: a round icon or a text tab. Visitors use it to change their decision. To move it into the footer, add the %s shortcode there: on pages with that button or a “Cookie settings” link, the floating one is not shown."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:720
+msgid "Show the floating button"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:722
+msgid "Round button with an icon"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:723
+msgid "Text tab at the screen edge"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:725
+msgid "Tab text"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:727
+msgid "Bottom left"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:728
+msgid "Bottom right"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:732
+msgid "Show it in page builder editors"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:733
+msgid "Bricks, Elementor, Divi, Oxygen, Breakdance and other builders show the page inside their editor. There the plugin shows only this button, the way visitors see it after making a choice: without the banner, blocking and tracking codes."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:744
+msgid "Categories visitors see in the settings window. Enable only those your site actually uses."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:747
+msgid "Always on"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:751
+msgid "Show the category"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:753
+msgid "Name"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:754
+msgid "Description"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:755
+msgid "Services"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:755
+msgid "Comma-separated, shown in the settings window. Tracking codes from the Blocking tab are added automatically."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:767
+msgid "In “Notice only” mode nothing is blocked and tracking codes are output right away. You can switch the mode on the General tab."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:769
+msgid "Tracking codes"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:769
+msgid "The plugin outputs the tracking code itself and runs it only after consent. If the code is already in your theme or another plugin, remove it there, otherwise visits are counted twice."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:772
+msgid "Counter ID"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:774
+msgid "Click map"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:775
+msgid "External links and downloads"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:776
+msgid "Accurate bounce rate"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:777
+msgid "Session Replay (Webvisor)"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:777
+msgid "Records visitor actions, including typing in form fields. Enable it deliberately and hide fields with personal data from recording."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:782
+msgid "Measurement ID"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:788
+msgid "Container ID"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:789
+msgid "Category"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:794
+msgid "The container runs as a whole, so choose the strictest category among the tags inside it."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:799
+msgid "Pixel ID"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:803
+msgid "Autoblocking"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:803
+msgid "The plugin finds code of known services added by the theme or other plugins and keeps it from loading before consent."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:804
+msgid "Block known analytics and advertising services"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:811
+msgid "Video and maps"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:811
+msgid "YouTube, Vimeo, VK Video, Rutube, Yandex Maps and Google Maps receive the visitor’s IP address when they load. With this option a placeholder is shown instead, and its button enables the “External services” category."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:812
+msgid "Block embedded content until consent"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:814
+msgid "Maps built with a JavaScript API stay empty until consent: no placeholder is shown for them."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:818
+msgid "Pass the visitor’s decision to Google Consent Mode"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:818
+msgid "Google tags inside GTM learn what the visitor agreed to and limit data collection themselves."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:821
+msgid "Your own blocking rules and the cookie list are on the Advanced tab."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:834
+msgid "Banner until a choice is made"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:837
+msgid "Dim the page and do not let it scroll until the visitor chooses"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:838
+msgid "The visitor sees the site only after clicking “Accept all” or “Necessary only”. Refusing is as easy as accepting, so this is not a forbidden cookie wall, but some visitors may leave the site."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:844
+msgid "Custom blocking rules"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:844
+msgid "For scripts the plugin does not know: what to block until consent and what never to touch."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:847
+msgid "Also block"
+msgstr ""
+
+#. translators: 1: rule format, 2: list of categories, 3: example rule.
+#: includes/class-enkrat-cookie-admin.php:850
+#, php-format
+msgid "One rule per line: %1$s. Categories: %2$s. Example: %3$s"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:851
+msgid "address or code fragment | category"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:858
+msgid "Never block"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:858
+msgid "Scripts whose address or code contains these strings are left alone. One exclusion per line."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:864
+msgid "Custom code"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:864
+msgid "For services that are not in the list: paste the full installation code, and the plugin runs it after consent to the selected category."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:867
+msgid "Only users allowed to publish unfiltered HTML can edit this code."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:869
+msgid "Analytics code"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:870
+msgid "Advertising code"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:895
+msgid "For agencies: the plugin appears under your name in the Settings menu, on this page and in the plugin list. The developer’s branding and links are hidden."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:898
+msgid "For agencies: the plugin appears under your name in the Settings menu, on this page, in the plugin list and in the update details. The developer’s branding and links are hidden."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:900
+msgid "White label"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:901
+msgid "Show the plugin under your own name"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:905
+msgid "Plugin name"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:905
+#: includes/class-enkrat-cookie-white-label.php:90
+msgid "Cookie Consent"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:906
+msgid "Author"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:907
+msgid "Author website"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:908
+msgid "Description in the plugin list"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:908
+msgid "Leave empty to keep the standard one"
+msgstr ""
+
+#. translators: 1: PHP constant name, 2: file name.
+#: includes/class-enkrat-cookie-admin.php:915
+#, php-format
+msgid "Any administrator of the site sees this setting and can turn it off. To hide it from a client, set white label with the %1$s constant in %2$s instead: this card then disappears."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:930
+msgid "Usage statistics"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:931
+msgid "Once a day the plugin lets its developer know that it works on this site. This shows how many sites use the plugin and which versions still need support."
+msgstr ""
+
+#. translators: 1: PHP constant name, 2: file name.
+#: includes/class-enkrat-cookie-admin.php:941
+#, php-format
+msgid "Sending is turned off by the %1$s constant in %2$s."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:947
+msgid "Send usage statistics to the plugin developer"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:956
+msgid "Sent: the site address, a random installation ID, the plugin and WordPress versions, and whether the plugin was activated, deactivated or deleted."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:957
+msgid "Never sent: email addresses, users, visitors, the consent log or settings."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:958
+msgid "Copies of the site on local addresses (localhost, .test, .local) send nothing."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:977
+msgid "Are you sure?"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:978
+msgid "The plugin is completely free. Statistics put no load on your site: it is one short background request a day. But it shows us that people really need the plugin, and that motivates us most to keep improving it."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:980
+msgid "Keep it on"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:981
+msgid "Turning it off anyway? Changed your mind? The load is zero, and the statistics contain no personal data of visitors or users."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1009
+msgid "Support the development"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1010
+msgid "Enkrat Cookie is free and will stay free. If it saved you time or a lawyer’s fee, you can support its development with any amount. Donations help keep the country laws up to date and add new services and translations."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1018
+msgid "By card"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1019
+msgid "A secure payment page opens in a new tab."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1021
+msgid "Donate by card"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1027
+msgid "Cryptocurrency"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1028
+msgid "Send coins only in the network shown next to the address: a transfer in another network will be lost."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1034
+msgid "Copied"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1034
+msgid "Copy"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1042
+msgid "Not ready to donate? Tell your colleagues about the plugin, that helps a lot too. Thank you!"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1081
+msgid "Cookies on the site"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1082
+msgid "The list is used for the cookie table on the cookie policy page and for removing cookies when a visitor withdraws consent."
+msgstr ""
+
+#. translators: %s: shortcode.
+#: includes/class-enkrat-cookie-admin.php:1089
+#, php-format
+msgid "Add the %s shortcode to the cookie policy page: the table builds itself from the tracking codes, the services found on the site and your list below, with lifetimes and purposes."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1099
+msgid "add to the list"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1107
+msgid "Found on the site"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1108
+msgid "Nothing yet. Open the site in this browser, accept all cookies and come back: cookies your browser received from the site will appear here."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1109
+msgid "The plugin sees the cookies this browser keeps for the site, except those hidden from scripts, such as the WordPress login cookies. Unknown ones are not in the table until you add them to the list and describe them."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1114
+msgid "Your cookies"
+msgstr ""
+
+#. translators: 1: line format, 2: list of categories, 3: example line.
+#: includes/class-enkrat-cookie-admin.php:1117
+#, php-format
+msgid "One cookie per line: %1$s. Categories: %2$s. An asterisk at the end of the name means any ending. Example: %3$s"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1118
+msgid "name | category | lifetime | purpose"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1120
+msgid "cart_id | necessary | 30 days | Keeps the shopping cart"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1128
+msgid "Preview the table (saved settings)"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1141
+msgid "Total decisions"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1142
+msgctxt "consent statistics"
+msgid "Accepted all"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1143
+msgctxt "consent statistics"
+msgid "Necessary only"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1144
+msgctxt "consent statistics"
+msgid "Custom choice"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1147
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1158
+msgid "The log is turned off on the General tab, new decisions are not recorded."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1162
+msgid "Latest records"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1165
+msgid "No records yet."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1169
+msgid "Date"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1170
+msgid "Decision"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1171
+#: includes/class-enkrat-cookie-admin.php:1339
+msgid "Categories"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1172
+msgid "Revision"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1173
+msgid "Page"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1191
+msgid "Download the full log (CSV)"
+msgstr ""
+
+#. translators: %s: service name.
+#: includes/class-enkrat-cookie-admin.php:1211
+#, php-format
+msgid "%s (category as set above)"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1227
+msgid "Services found on the site will appear here after visitors open its pages."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1231
+msgid "Found and blocked on the site:"
+msgstr ""
+
+#. translators: 1: human-readable time difference, 2: page path.
+#: includes/class-enkrat-cookie-admin.php:1239
+#, php-format
+msgid "%1$s ago, %2$s"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1244
+msgid "remove"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1251
+msgid "These services go into the cookie table. If you have removed a service’s code from the site, remove it here too: if the code is still on some page, the service will come back when that page is opened."
+msgstr ""
+
+#. translators: %d: number of days.
+#: includes/class-enkrat-cookie-admin.php:1254
+#, php-format
+msgid "A service not seen on the site for %d day leaves the list by itself."
+msgid_plural "A service not seen on the site for %d days leaves the list by itself."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-enkrat-cookie-admin.php:1267
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1284
+msgid "For developers: manual markup and API"
+msgstr ""
+
+#. translators: 1: type attribute, 2: src attribute, 3: data-enkrat-src attribute.
+#: includes/class-enkrat-cookie-admin.php:1290
+#, php-format
+msgid "Any script can be blocked manually: change %1$s and move %2$s to %3$s."
+msgstr ""
+
+#. translators: %s: WordPress function name.
+#: includes/class-enkrat-cookie-admin.php:1309
+#, php-format
+msgid "Scripts added with %s are blocked by handle:"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1313
+msgid "JavaScript API:"
+msgstr ""
+
+#. translators: %s: HTML attribute name.
+#: includes/class-enkrat-cookie-admin.php:1322
+#, php-format
+msgid "The %s attribute on a tag excludes it from autoblocking."
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1336
+msgid "General"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1337
+msgid "Texts"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1338
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1340
+msgid "Blocking"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1341
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1342
+msgid "Log"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1346
+msgid "Donate"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1360
+msgid "No banner"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1367
+#: includes/class-enkrat-cookie-settings.php:242
+msgid "Necessary"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1368
+#: includes/class-enkrat-cookie-settings.php:246
+msgid "Analytics"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1369
+#: includes/class-enkrat-cookie-settings.php:250
+msgid "Advertising"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1370
+#: includes/class-enkrat-cookie-settings.php:254
+msgid "External services"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1379
+msgctxt "consent log record"
+msgid "Accepted all"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1380
+msgctxt "consent log record"
+msgid "Necessary only"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1381
+msgctxt "consent log record"
+msgid "Custom choice"
+msgstr ""
+
+#: includes/class-enkrat-cookie-admin.php:1382
+msgctxt "consent log record"
+msgid "Acknowledged"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:111
+msgid "Cookie"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:112
+msgid "Service"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:113
+msgid "Purpose"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:114
+msgid "Lifetime"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:120
+msgid "Lifetimes are maximums: the browser may delete a cookie earlier."
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:137
+#: includes/class-enkrat-cookie-cookies.php:151
+#: includes/class-enkrat-cookie-cookies.php:174
+msgid "This website"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:138
+msgid "Remembers the visitor’s cookie choice"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:186
+msgid "Your list"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:214
+msgid "Web analytics: how visitors use the site"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:215
+msgid "Advertising: measuring ads and showing relevant ads"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:216
+msgid "Session recordings and heatmaps"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:217
+msgid "Call tracking and marketing analytics"
+msgstr ""
+
+#: includes/class-enkrat-cookie-cookies.php:229
+msgid "Until the browser is closed"
+msgstr ""
+
+#. translators: %d: number of minutes.
+#: includes/class-enkrat-cookie-cookies.php:239
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of hours.
+#: includes/class-enkrat-cookie-cookies.php:242
+#, php-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of days.
+#: includes/class-enkrat-cookie-cookies.php:245
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of months.
+#: includes/class-enkrat-cookie-cookies.php:248
+#, php-format
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of years.
+#: includes/class-enkrat-cookie-cookies.php:251
+#, php-format
+msgid "%d year"
+msgid_plural "%d years"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-enkrat-cookie-frontend.php:364
+msgid "Close"
+msgstr ""
+
+#: includes/class-enkrat-cookie-frontend.php:365
+msgid "Always active"
+msgstr ""
+
+#: includes/class-enkrat-cookie-frontend.php:366
+msgid "Cookie notice"
+msgstr ""
+
+#: includes/class-enkrat-cookie-log.php:269
+msgid "Sorry, you are not allowed to export the consent log."
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:191
+msgid "Yandex Metrica"
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:194
+msgid "VK Ads / Top.Mail.Ru"
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:195
+msgid "Yandex Advertising Network"
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:209
+msgid "VK Video"
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:211
+msgid "Dzen"
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:213
+msgid "Yandex Maps"
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:214
+msgid "Google Maps"
+msgstr ""
+
+#: includes/class-enkrat-cookie-services.php:215
+msgid "Custom rules"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:223
+msgid "We use cookies"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:224
+msgid "Necessary cookies keep the site running. We only load analytics and advertising with your consent, and you can change your choice at any time."
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:225
+msgid "We use cookies to make the site work properly and web analytics to make it more convenient."
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:226
+msgid "Privacy Policy"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:227
+msgid "Cookie Policy"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:229
+msgid "Accept all"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:230
+msgid "Necessary only"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:231
+msgid "Customize"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:232
+msgid "Save my choice"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:233
+msgid "Got it"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:234
+#: includes/class-enkrat-cookie-settings.php:236
+msgid "Cookie settings"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:235
+msgid "Choose which cookies and services to allow. You can change your decision at any time."
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:237
+msgid "This content is loaded from a third-party service. When it loads, the service receives your IP address."
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:238
+msgid "Allow external services"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:239
+msgid "Cookie consent"
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:243
+msgid "Keep the site running: navigation, form submission, security and remembering your choice. They cannot be switched off."
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:247
+msgid "Show how visitors use the site: which pages they open and where they run into difficulties. This helps us make the site better."
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:251
+msgid "Help show ads that may interest you and measure their effectiveness, including on other websites."
+msgstr ""
+
+#: includes/class-enkrat-cookie-settings.php:255
+msgid "Videos, maps and other content from third-party websites. When it loads, your IP address is sent to the service."
+msgstr ""

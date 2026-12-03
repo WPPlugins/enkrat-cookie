@@ -1,0 +1,1422 @@
+/*
+ * Палитра студии ENKRAT. Orbit Blue - для рамок, переключателей и фокуса:
+ * контраст с белым 3,1:1 достаточен для элементов управления, но не для текста,
+ * поэтому под текст на акценте идёт Deep Blue.
+ */
+.enkrat-admin {
+  --ek-space: #050a11;
+  --ek-navy: #09121e;
+  --ek-ink: #111d30;
+  --ek-ink-hover: #1d2f4d;
+  --ek-accent: #6b92d6;
+  --ek-ice: #94b4e6;
+  --ek-solar: #edb392;
+  --ek-soft: #f5f4f3;
+  --ek-silver: #bcc2cc;
+  --ek-steel: #697382;
+  --ek-fg: #1d2327;
+  --ek-text: #3c434a;
+  --ek-muted: #646970;
+  --ek-line: #dcdcde;
+  --ek-surface: #f6f7f7;
+  --ek-radius: 8px;
+  max-width: 1280px;
+  color: var(--ek-text);
+}
+
+.enkrat-admin *,
+.enkrat-admin *::before,
+.enkrat-admin *::after {
+  box-sizing: border-box;
+}
+
+.enkrat-admin code {
+  padding: 1px 5px;
+  font-size: 12px;
+  background: #f0f0f1;
+  border-radius: 4px;
+}
+
+/* ----------------------------------------------------------------- шапка */
+
+.enkrat-admin__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 12px 0 20px;
+}
+
+.enkrat-admin__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.enkrat-admin__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Префикс .enkrat-admin перебивает display: inline-block у .wp-core-ui .button. */
+.enkrat-admin .enkrat-admin__video {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.enkrat-admin__video svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.enkrat-admin__logo {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(237, 179, 146, 0.22), transparent 55%),
+    radial-gradient(circle at 10% 90%, rgba(107, 146, 214, 0.28), transparent 55%),
+    var(--ek-space);
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px rgba(188, 194, 204, 0.12);
+}
+
+.enkrat-admin__logo img {
+  display: block;
+  width: 36px;
+  height: auto;
+}
+
+/* White label: нейтральный значок вместо знака студии. */
+.enkrat-admin__logo--plain {
+  color: var(--ek-fg);
+  background: #fff;
+  box-shadow: inset 0 0 0 1px var(--ek-line);
+}
+
+.enkrat-admin .enkrat-admin__title {
+  margin: 0;
+  padding: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ek-fg);
+}
+
+.enkrat-admin__subtitle {
+  margin: 2px 0 0;
+  color: var(--ek-muted);
+}
+
+.enkrat-admin__by {
+  white-space: nowrap;
+}
+
+.enkrat-admin__by::before {
+  content: "·";
+  margin: 0 6px 0 2px;
+}
+
+.enkrat-admin__by a {
+  font-weight: 600;
+  color: var(--ek-ink);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+.enkrat-admin__by a:hover,
+.enkrat-admin__by a:focus {
+  color: var(--ek-accent);
+}
+
+/* ---------------------------------------------- колонки: настройки и студия */
+
+.enkrat-admin__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.enkrat-admin__layout--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.enkrat-admin__main {
+  min-width: 0;
+}
+
+/* ---------------------------------------------------------------- вкладки */
+
+.enkrat-admin__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 20px;
+  padding: 4px;
+  background: #fff;
+  border: 1px solid var(--ek-line);
+  border-radius: 10px;
+}
+
+.enkrat-admin__tab {
+  padding: 8px 14px;
+  font-weight: 500;
+  color: var(--ek-text);
+  text-decoration: none;
+  border-radius: 7px;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.enkrat-admin__tab:hover {
+  color: var(--ek-fg);
+  background: var(--ek-surface);
+}
+
+.enkrat-admin__tab:focus {
+  box-shadow: 0 0 0 2px var(--ek-accent);
+  outline: none;
+}
+
+.enkrat-admin__tab[aria-selected="true"] {
+  color: #fff;
+  background: var(--ek-ink);
+}
+
+.enkrat-admin__panel[hidden] {
+  display: none;
+}
+
+.enkrat-panel-intro {
+  margin: 0 0 16px;
+  color: var(--ek-muted);
+}
+
+/* ---------------------------------------------------------------- карточки */
+
+.enkrat-card {
+  margin-bottom: 16px;
+  padding: 20px 24px;
+  background: #fff;
+  border: 1px solid var(--ek-line);
+  border-radius: var(--ek-radius);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.enkrat-admin .enkrat-card__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-card__description {
+  margin: -6px 0 16px;
+  max-width: 72ch;
+  color: var(--ek-muted);
+}
+
+/* ------------------------------------------------------------------- поля */
+
+.enkrat-field {
+  margin-bottom: 16px;
+}
+
+.enkrat-field:last-child {
+  margin-bottom: 0;
+}
+
+.enkrat-field__label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-field__help {
+  margin: 6px 0 0;
+  max-width: 72ch;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ek-muted);
+}
+
+/* Подсказка прямо в карточке, а не в поле: отступ до следующего поля ей нужен свой. */
+.enkrat-card > .enkrat-field__help:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.enkrat-admin .enkrat-input {
+  width: 100%;
+  max-width: 560px;
+  min-height: 36px;
+  border-color: #c3c4c7;
+  border-radius: 6px;
+}
+
+.enkrat-admin .enkrat-input--short {
+  max-width: 140px;
+}
+
+.enkrat-admin .enkrat-input--code {
+  max-width: none;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 12px;
+}
+
+.enkrat-admin textarea.enkrat-input {
+  max-width: none;
+  padding: 8px 10px;
+}
+
+.enkrat-admin textarea.enkrat-input[readonly] {
+  background: var(--ek-surface);
+}
+
+.enkrat-grid {
+  display: grid;
+  gap: 0 20px;
+}
+
+.enkrat-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.enkrat-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.enkrat-grid .enkrat-field:last-child {
+  margin-bottom: 16px;
+}
+
+.enkrat-list {
+  margin: 0 0 16px 18px;
+  list-style: disc;
+}
+
+.enkrat-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ------------------------------------------------------- cookie на сайте */
+
+.enkrat-found {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 0;
+}
+
+.enkrat-found[hidden] {
+  display: none;
+}
+
+.enkrat-found__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 3px 10px;
+  font-size: 12px;
+  background: var(--ek-surface);
+  border-radius: 999px;
+}
+
+.enkrat-found__item--unknown {
+  background: #fcf9e8;
+}
+
+.enkrat-found__owner {
+  color: var(--ek-muted);
+}
+
+.enkrat-admin .enkrat-found__add {
+  font-size: 12px;
+}
+
+.enkrat-table-preview {
+  margin-top: 8px;
+}
+
+.enkrat-table-preview__summary {
+  color: #2271b1;
+  cursor: pointer;
+}
+
+.enkrat-table-preview__body {
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.enkrat-table-preview__body table {
+  width: 100%;
+  margin-bottom: 16px;
+  border-collapse: collapse;
+}
+
+.enkrat-table-preview__body th,
+.enkrat-table-preview__body td {
+  padding: 6px 10px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f1;
+}
+
+.enkrat-admin .enkrat-table-preview__body h3 {
+  margin: 16px 0 4px;
+  font-size: 14px;
+}
+
+/* ------------------------------------------------------- правила по странам */
+
+/* Скрипт прячет строки атрибутом hidden, а display у них свой - нужен явный запрет. */
+.enkrat-geo [hidden] {
+  display: none;
+}
+
+.enkrat-geo__law {
+  display: grid;
+  gap: 10px;
+  margin: 4px 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.enkrat-admin .enkrat-geo__title {
+  margin: 24px 0 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-geo__rules {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.enkrat-geo__rules:empty {
+  display: none;
+}
+
+.enkrat-admin .enkrat-geo__add {
+  margin: 12px 0 20px;
+}
+
+.enkrat-geo__check {
+  max-width: 72ch;
+}
+
+/* Режим в блоке закона: полоса слева - цвет строгости, от синего к серому. */
+.enkrat-geo-mode {
+  margin: 0;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid var(--ek-line);
+  border-left: 4px solid var(--ek-accent);
+  border-radius: var(--ek-radius);
+}
+
+.enkrat-geo-mode--notice {
+  border-left-color: #dba617;
+}
+
+.enkrat-geo-mode--off {
+  border-left-color: #c3c4c7;
+}
+
+.enkrat-geo-mode__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.enkrat-geo-mode__badge,
+.enkrat-geo-mode__name {
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-geo-mode__count {
+  padding: 1px 8px;
+  font-size: 12px;
+  color: var(--ek-muted);
+  background: var(--ek-surface);
+  border-radius: 999px;
+}
+
+.enkrat-admin .enkrat-geo-mode__select {
+  width: auto;
+  min-width: 220px;
+  margin-left: auto;
+}
+
+.enkrat-geo-mode__note {
+  margin: 4px 0 0;
+}
+
+.enkrat-geo-mode__countries {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ek-muted);
+}
+
+.enkrat-geo-mode__all summary {
+  margin-top: 2px;
+  color: #2271b1;
+  cursor: pointer;
+}
+
+.enkrat-geo-mode__list {
+  margin: 6px 0 0;
+  line-height: 1.6;
+}
+
+/* Исключение: страна, режим, что требует закон, удаление. */
+.enkrat-geo-rule {
+  display: grid;
+  grid-template-areas: "country mode law remove";
+  grid-template-columns: minmax(0, 260px) minmax(0, 220px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.enkrat-admin .enkrat-geo-rule__country {
+  grid-area: country;
+  max-width: none;
+}
+
+.enkrat-admin .enkrat-geo-rule__mode {
+  grid-area: mode;
+  max-width: none;
+}
+
+.enkrat-geo-rule__law {
+  grid-area: law;
+  font-size: 12px;
+  color: var(--ek-muted);
+}
+
+.enkrat-geo-rule__remove {
+  grid-area: remove;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--ek-muted);
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.enkrat-geo-rule__remove:hover,
+.enkrat-geo-rule__remove:focus-visible {
+  color: #b32d2e;
+  background: #fff;
+  border-color: var(--ek-line);
+}
+
+.enkrat-geo-rule__remove:focus-visible {
+  outline: 2px solid var(--ek-accent);
+  outline-offset: 1px;
+}
+
+/* -------------------------------------------------------- переключатели */
+
+.enkrat-switch,
+.enkrat-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.enkrat-switch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.enkrat-switch__track {
+  position: relative;
+  flex: none;
+  width: 36px;
+  height: 20px;
+  background: #c3c4c7;
+  border-radius: 999px;
+  transition: background-color 0.2s;
+}
+
+.enkrat-switch__track::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.enkrat-switch input:checked + .enkrat-switch__track {
+  background: var(--ek-accent);
+}
+
+.enkrat-switch input:checked + .enkrat-switch__track::after {
+  transform: translateX(16px);
+}
+
+.enkrat-switch input:focus-visible + .enkrat-switch__track {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--ek-accent);
+}
+
+.enkrat-switch__label,
+.enkrat-checkbox__label {
+  font-weight: 500;
+  color: var(--ek-fg);
+}
+
+.enkrat-checkbox input {
+  margin: 0;
+}
+
+/* --------------------------------------------------------- выбор карточкой */
+
+.enkrat-choices {
+  display: grid;
+  gap: 12px;
+}
+
+.enkrat-choices--wide {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.enkrat-choices--layout,
+.enkrat-choices--compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.enkrat-choice {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+
+.enkrat-choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.enkrat-choice__body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--ek-line);
+  border-radius: var(--ek-radius);
+  transition: border-color 0.15s, box-shadow 0.15s, background-color 0.15s;
+}
+
+.enkrat-choice:hover .enkrat-choice__body {
+  border-color: #a7aaad;
+}
+
+.enkrat-choice input:checked + .enkrat-choice__body {
+  background: color-mix(in srgb, var(--ek-accent) 5%, #fff);
+  border-color: var(--ek-accent);
+  box-shadow: 0 0 0 1px var(--ek-accent);
+}
+
+.enkrat-choice input:focus-visible + .enkrat-choice__body {
+  box-shadow: 0 0 0 1px var(--ek-accent), 0 0 0 4px color-mix(in srgb, var(--ek-accent) 25%, transparent);
+}
+
+.enkrat-choice__label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-choice__description {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ek-muted);
+}
+
+.enkrat-choices--layout .enkrat-choice__body,
+.enkrat-choices--compact .enkrat-choice__body {
+  align-items: center;
+  text-align: center;
+}
+
+/* Миниатюры расположения баннера. */
+
+.enkrat-layout {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 150px;
+  height: 84px;
+  margin-bottom: 4px;
+  background: linear-gradient(#e2e4e7 0 10px, #f0f0f1 10px);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.enkrat-layout__banner {
+  position: absolute;
+  bottom: 8px;
+  height: 26px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+.enkrat-layout__banner::after {
+  content: "";
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  width: 22px;
+  height: 7px;
+  background: var(--ek-accent);
+  border-radius: 2px;
+}
+
+.enkrat-layout--bottom-left .enkrat-layout__banner {
+  left: 8px;
+  width: 58px;
+  height: 36px;
+}
+
+.enkrat-layout--bottom-right .enkrat-layout__banner {
+  right: 8px;
+  width: 58px;
+  height: 36px;
+}
+
+.enkrat-layout--bar .enkrat-layout__banner {
+  left: 8px;
+  right: 8px;
+  height: 20px;
+}
+
+/* Миниатюры вида плавающей кнопки. */
+
+.enkrat-fab-preview {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 150px;
+  height: 64px;
+  margin-bottom: 4px;
+  background: linear-gradient(#e2e4e7 0 10px, #f0f0f1 10px);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.enkrat-fab-preview__shape {
+  position: absolute;
+  left: 10px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+.enkrat-fab-preview--icon .enkrat-fab-preview__shape {
+  bottom: 8px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+
+.enkrat-fab-preview--tab .enkrat-fab-preview__shape {
+  bottom: 0;
+  width: 52px;
+  height: 11px;
+  border-radius: 3px 3px 0 0;
+}
+
+.enkrat-swatch {
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 2px;
+  border: 1px solid var(--ek-line);
+  border-radius: 50%;
+}
+
+.enkrat-swatch--light {
+  background: #fff;
+}
+
+.enkrat-swatch--dark {
+  background: #18181b;
+}
+
+.enkrat-swatch--auto {
+  background: linear-gradient(135deg, #fff 50%, #18181b 50%);
+}
+
+.enkrat-color {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.enkrat-color input[type="color"] {
+  width: 44px;
+  height: 36px;
+  padding: 2px;
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.enkrat-admin .enkrat-color__hex {
+  width: 110px;
+  min-height: 36px;
+  font-family: Consolas, Monaco, monospace;
+  border-radius: 6px;
+}
+
+/* ------------------------------------------------------------- значки */
+
+.enkrat-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ek-muted);
+  background: #f0f0f1;
+  border-radius: 999px;
+}
+
+.enkrat-badge--accent {
+  color: var(--ek-ink);
+  background: color-mix(in srgb, var(--ek-accent) 18%, #fff);
+}
+
+.enkrat-alert {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-left: 4px solid;
+  border-radius: 4px;
+}
+
+.enkrat-alert--warning {
+  background: #fcf9e8;
+  border-color: #dba617;
+}
+
+.enkrat-alert--info {
+  background: #f0f6fc;
+  border-color: #72aee6;
+}
+
+/* ------------------------------------------------------------ блокировка */
+
+.enkrat-integration {
+  padding: 16px 0;
+  border-top: 1px solid #f0f0f1;
+}
+
+.enkrat-integration:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.enkrat-admin .enkrat-integration__title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-services {
+  margin: 16px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.enkrat-services legend {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-services__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.enkrat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px 5px 8px;
+  background: var(--ek-surface);
+  border: 1px solid var(--ek-line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.enkrat-chip input {
+  margin: 0;
+}
+
+.enkrat-chip:has(input:checked) {
+  background: color-mix(in srgb, var(--ek-accent) 8%, #fff);
+  border-color: color-mix(in srgb, var(--ek-accent) 40%, #fff);
+}
+
+.enkrat-detected {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #f0f6fc;
+  border-radius: 6px;
+}
+
+.enkrat-detected__title {
+  margin: 0 0 6px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-detected__list {
+  margin: 0;
+}
+
+.enkrat-detected__item {
+  margin: 0 0 2px;
+}
+
+.enkrat-detected__meta {
+  color: var(--ek-muted);
+}
+
+.enkrat-detected__forget {
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+.enkrat-detected__help {
+  margin: 8px 0 0;
+  max-width: 72ch;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ek-muted);
+}
+
+.enkrat-dev {
+  padding: 0;
+}
+
+.enkrat-dev__summary {
+  padding: 16px 24px;
+  font-weight: 600;
+  color: var(--ek-fg);
+  cursor: pointer;
+}
+
+.enkrat-dev__body {
+  padding: 0 24px 20px;
+}
+
+.enkrat-dev pre {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  overflow-x: auto;
+  color: #e4e4e7;
+  background: #18181b;
+  border-radius: 6px;
+}
+
+.enkrat-dev pre code {
+  padding: 0;
+  color: inherit;
+  background: none;
+}
+
+/* ----------------------------------------------------------------- журнал */
+
+.enkrat-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.enkrat-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 16px;
+  background: var(--ek-surface);
+  border-radius: 6px;
+}
+
+.enkrat-stat__value {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ek-fg);
+}
+
+.enkrat-stat__label {
+  font-size: 12px;
+  color: var(--ek-muted);
+}
+
+.enkrat-table-wrap {
+  margin-bottom: 16px;
+  overflow-x: auto;
+}
+
+.enkrat-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.enkrat-table th,
+.enkrat-table td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f1;
+}
+
+.enkrat-table th {
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-table__url {
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.enkrat-tag {
+  display: inline-block;
+  margin: 1px 0;
+  padding: 1px 7px;
+  font-size: 11px;
+  border-radius: 999px;
+}
+
+.enkrat-tag--on {
+  color: #00703c;
+  background: #e6f4ea;
+}
+
+.enkrat-tag--off {
+  color: #8a2424;
+  background: #fbeaea;
+}
+
+.enkrat-empty,
+.enkrat-muted {
+  color: var(--ek-muted);
+}
+
+/* ------------------------------------------------------ панель сохранения */
+
+.enkrat-admin__savebar {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin: 0 -1px;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--ek-line);
+  border-radius: var(--ek-radius) var(--ek-radius) 0 0;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(6px);
+}
+
+.enkrat-admin__savebar[hidden] {
+  display: none;
+}
+
+.enkrat-admin__savehint {
+  font-size: 12px;
+  color: var(--ek-muted);
+}
+
+.enkrat-admin .button-primary {
+  background: var(--ek-ink);
+  border-color: var(--ek-ink);
+}
+
+.enkrat-admin .button-primary:hover,
+.enkrat-admin .button-primary:focus {
+  background: var(--ek-ink-hover);
+  border-color: var(--ek-ink-hover);
+}
+
+.enkrat-admin .button-primary:focus {
+  box-shadow: 0 0 0 1px #fff, 0 0 0 3px var(--ek-accent);
+}
+
+/* -------------------------------------------------- карточка студии ENKRAT */
+
+.enkrat-promo {
+  position: sticky;
+  top: 46px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  overflow: hidden;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ek-silver);
+  background:
+    radial-gradient(260px 180px at 100% 0%, rgba(107, 146, 214, 0.2), transparent 70%),
+    radial-gradient(240px 200px at 0% 100%, rgba(237, 179, 146, 0.12), transparent 70%),
+    var(--ek-space);
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px rgba(188, 194, 204, 0.12), 0 12px 32px -16px rgba(5, 10, 17, 0.6);
+}
+
+.enkrat-promo__logo {
+  display: block;
+  align-self: flex-start;
+  margin: -4px 0 2px -6px;
+  border-radius: 6px;
+}
+
+.enkrat-promo__logo img {
+  display: block;
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+}
+
+.enkrat-promo__logo:focus {
+  box-shadow: 0 0 0 2px var(--ek-accent);
+  outline: none;
+}
+
+.enkrat-admin .enkrat-promo__title {
+  margin: 0;
+  padding: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ek-soft);
+}
+
+.enkrat-promo__text,
+.enkrat-promo__note {
+  margin: 0;
+}
+
+.enkrat-promo__list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.enkrat-promo__item {
+  position: relative;
+  margin: 0;
+  padding-left: 18px;
+  color: var(--ek-soft);
+}
+
+/* Точка-орбита: тёплое ядро и холодное свечение, как на логотипе. */
+.enkrat-promo__item::before {
+  content: "";
+  position: absolute;
+  top: 0.55em;
+  left: 2px;
+  width: 7px;
+  height: 7px;
+  background: var(--ek-soft);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(107, 146, 214, 0.45), 0 0 8px rgba(107, 146, 214, 0.8);
+}
+
+.enkrat-promo__item:nth-child(even)::before {
+  box-shadow: 0 0 0 2px rgba(237, 179, 146, 0.45), 0 0 8px rgba(237, 179, 146, 0.8);
+}
+
+.enkrat-promo__button {
+  display: block;
+  margin-top: 4px;
+  padding: 11px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--ek-space);
+  text-decoration: none;
+  background: var(--ek-soft);
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2), 0 6px 20px -6px rgba(107, 146, 214, 0.7);
+  transition: background-color 0.15s, box-shadow 0.15s;
+}
+
+.enkrat-promo__button:hover,
+.enkrat-promo__button:focus {
+  color: var(--ek-space);
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.4), 0 8px 24px -6px rgba(237, 179, 146, 0.8);
+}
+
+.enkrat-promo__button:focus {
+  outline: 2px solid var(--ek-accent);
+  outline-offset: 2px;
+}
+
+.enkrat-promo__note {
+  font-size: 12px;
+  color: var(--ek-steel);
+}
+
+/* ---------------------------------------------------- просьба и поддержка */
+
+/* Вкладка «Поддержать» заметна сердечком, но не спорит с выбранной вкладкой. */
+.enkrat-admin__tab--donate::before {
+  content: "\2665" / "";
+  margin-right: 6px;
+  color: #e8576a;
+}
+
+/* Тёплый тон, как у солнца в логотипе: просьба, а не предупреждение. */
+.enkrat-nudge {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  max-width: 640px;
+  margin: 0 0 16px;
+  padding: 16px 18px;
+  background: #fdf3ec;
+  border: 1px solid #f3cdb5;
+  border-radius: var(--ek-radius);
+}
+
+.enkrat-nudge[hidden] {
+  display: none;
+}
+
+.enkrat-nudge__icon {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  animation: enkrat-wobble 0.7s ease-in-out;
+}
+
+.enkrat-nudge__title {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-nudge__text {
+  margin: 0 0 12px;
+  color: var(--ek-text);
+}
+
+.enkrat-nudge__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+}
+
+.enkrat-nudge__note {
+  flex: 1 1 240px;
+  font-size: 12px;
+  color: var(--ek-muted);
+}
+
+@keyframes enkrat-wobble {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+
+  25% {
+    transform: rotate(-10deg);
+  }
+
+  50% {
+    transform: rotate(8deg);
+  }
+
+  75% {
+    transform: rotate(-4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enkrat-nudge__icon {
+    animation: none;
+  }
+}
+
+.enkrat-donate__hero {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.enkrat-donate__icon {
+  flex: none;
+  width: 72px;
+  height: 72px;
+}
+
+.enkrat-donate__intro {
+  max-width: 72ch;
+  margin: 0;
+  color: var(--ek-text);
+}
+
+.enkrat-donate__ways {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.enkrat-donate__way {
+  padding: 16px 18px;
+  background: var(--ek-surface);
+  border: 1px solid var(--ek-line);
+  border-radius: var(--ek-radius);
+}
+
+/* Короткий способ - в одну строку с кнопкой, чтобы не растягивать вкладку. */
+.enkrat-donate__way--card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.enkrat-donate__way--card .enkrat-donate__text {
+  margin-bottom: 0;
+}
+
+.enkrat-admin .enkrat-donate__title {
+  margin: 0 0 6px;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ek-fg);
+}
+
+.enkrat-donate__text {
+  margin: 0 0 12px;
+  color: var(--ek-muted);
+}
+
+.enkrat-donate__wallets {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.enkrat-donate__wallet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 10px;
+  align-items: center;
+  margin: 0;
+}
+
+.enkrat-donate__network {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ek-muted);
+}
+
+.enkrat-admin .enkrat-donate__address {
+  padding: 6px 8px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  background: #fff;
+  border: 1px solid var(--ek-line);
+  border-radius: 6px;
+}
+
+.enkrat-donate__note {
+  margin: 0;
+  color: var(--ek-muted);
+}
+
+@media (max-width: 1180px) {
+  .enkrat-admin__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .enkrat-promo {
+    position: static;
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 782px) {
+  .enkrat-geo-rule {
+    grid-template-areas: "country remove" "mode mode" "law law";
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .enkrat-admin .enkrat-geo-mode__select {
+    margin-left: 0;
+  }
+
+  .enkrat-grid--2,
+  .enkrat-grid--3,
+  .enkrat-choices--wide,
+  .enkrat-stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .enkrat-choices--layout,
+  .enkrat-choices--compact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .enkrat-card {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,45 @@
+<wpml-config>
+    <admin-texts>
+        <key name="enkrat_cookie_settings">
+            <key name="title"/>
+            <key name="message"/>
+            <key name="notice_message"/>
+            <key name="policy_label"/>
+            <key name="cookie_label"/>
+            <key name="consent_label"/>
+            <key name="btn_accept"/>
+            <key name="btn_reject"/>
+            <key name="btn_settings"/>
+            <key name="btn_save"/>
+            <key name="btn_ok"/>
+            <key name="modal_title"/>
+            <key name="modal_intro"/>
+            <key name="link_label"/>
+            <key name="embed_text"/>
+            <key name="embed_button"/>
+            <key name="fab_text"/>
+            <key name="categories">
+                <key name="necessary">
+                    <key name="title"/>
+                    <key name="description"/>
+                    <key name="services"/>
+                </key>
+                <key name="analytics">
+                    <key name="title"/>
+                    <key name="description"/>
+                    <key name="services"/>
+                </key>
+                <key name="marketing">
+                    <key name="title"/>
+                    <key name="description"/>
+                    <key name="services"/>
+                </key>
+                <key name="external">
+                    <key name="title"/>
+                    <key name="description"/>
+                    <key name="services"/>
+                </key>
+            </key>
+        </key>
+    </admin-texts>
+</wpml-config>

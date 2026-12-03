@@ -1,0 +1,832 @@
+/*
+ * Enkrat Cookie - стили баннера. Подключаются внутрь Shadow DOM.
+ *
+ * all: initial на хосте обрывает наследование шрифта, цвета, межстрочного
+ * интервала и прочего от темы. !important в :host сильнее любых правил страницы,
+ * в том числе с !important: для них внутренний контекст побеждает внешний.
+ * Размеры заданы в px, а не в rem: темы часто меняют font-size у html.
+ */
+
+:host {
+  all: initial !important;
+  display: block !important;
+  position: static !important;
+}
+
+:host([data-font="inherit"]) {
+  font-family: inherit !important;
+}
+
+/* Кнопка настроек из шорткода стоит в строке, рядом со ссылками подвала. */
+:host([data-inline]) {
+  display: inline-block !important;
+  vertical-align: middle !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.ek {
+  --bg: #ffffff;
+  --fg: #18181b;
+  --text: #52525b;
+  --muted: #71717a;
+  --line: rgba(24, 24, 27, 0.09);
+  --line-strong: rgba(24, 24, 27, 0.16);
+  --surface: #f4f4f5;
+  --surface-hover: #e9e9ec;
+  --switch-off: #d4d4d8;
+  --backdrop: rgba(24, 24, 27, 0.45);
+  --shadow: 0 0 0 1px rgba(24, 24, 27, 0.06), 0 4px 8px -2px rgba(24, 24, 27, 0.06), 0 22px 48px -12px rgba(24, 24, 27, 0.24);
+  --accent: var(--ek-accent, #18181b);
+  --accent-fg: var(--ek-accent-fg, #ffffff);
+  --radius: 16px;
+  --radius-btn: 10px;
+  --radius-inner: 12px;
+  --gap: 16px;
+  --z: 2147483600;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--text);
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  color-scheme: light;
+}
+
+.ek[data-font="inherit"] {
+  font-family: inherit;
+}
+
+.ek[data-radius="none"] {
+  --radius: 0px;
+  --radius-btn: 0px;
+  --radius-inner: 0px;
+}
+
+.ek[data-radius="sm"] {
+  --radius: 8px;
+  --radius-btn: 6px;
+  --radius-inner: 6px;
+}
+
+.ek[data-radius="lg"] {
+  --radius: 24px;
+  --radius-btn: 14px;
+  --radius-inner: 16px;
+}
+
+.ek[data-theme="dark"] {
+  --bg: #18181b;
+  --fg: #fafafa;
+  --text: #d4d4d8;
+  --muted: #a1a1aa;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --surface: #27272a;
+  --surface-hover: #323236;
+  --switch-off: #52525b;
+  --backdrop: rgba(0, 0, 0, 0.6);
+  --shadow: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 22px 48px -12px rgba(0, 0, 0, 0.7);
+  --accent: var(--ek-accent-dark, #fafafa);
+  --accent-fg: var(--ek-accent-dark-fg, #18181b);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  .ek[data-theme="auto"] {
+    --bg: #18181b;
+    --fg: #fafafa;
+    --text: #d4d4d8;
+    --muted: #a1a1aa;
+    --line: rgba(255, 255, 255, 0.08);
+    --line-strong: rgba(255, 255, 255, 0.16);
+    --surface: #27272a;
+    --surface-hover: #323236;
+    --switch-off: #52525b;
+    --backdrop: rgba(0, 0, 0, 0.6);
+    --shadow: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 22px 48px -12px rgba(0, 0, 0, 0.7);
+    --accent: var(--ek-accent-dark, #fafafa);
+    --accent-fg: var(--ek-accent-dark-fg, #18181b);
+    color-scheme: dark;
+  }
+}
+
+/* ------------------------------------------------------------------ текст */
+
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ----------------------------------------------------------------- кнопки */
+
+.ek-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 42px;
+  margin: 0;
+  padding: 10px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: none;
+  white-space: normal;
+  color: var(--fg);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-btn);
+  box-shadow: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, transform 0.1s;
+}
+
+.ek-btn:active {
+  transform: translateY(1px);
+}
+
+.ek-btn:focus-visible,
+.ek-icon-btn:focus-visible,
+.ek-fab:focus-visible,
+.ek-modal__panel:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.ek-modal__panel:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.ek-btn--primary {
+  color: var(--accent-fg);
+  background: var(--accent);
+}
+
+.ek-btn--secondary {
+  background: var(--surface);
+}
+
+.ek-btn--outline {
+  border-color: var(--line-strong);
+}
+
+.ek-btn--ghost {
+  min-height: 36px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.ek-icon-btn {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  margin: 0;
+  padding: 0;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-btn);
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.ek-icon-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Затемнение под баннером, пока посетитель не выбрал (настройка «до выбора»). */
+.ek-backdrop {
+  position: fixed;
+  z-index: calc(var(--z) - 1);
+  inset: 0;
+  background: var(--backdrop);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.ek-backdrop.is-visible {
+  opacity: 1;
+}
+
+/* ----------------------------------------------------------------- баннер */
+
+.ek-banner {
+  position: fixed;
+  z-index: var(--z);
+  bottom: 20px;
+  width: 400px;
+  max-width: calc(100vw - 40px);
+  max-height: calc(100vh - 40px);
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 20px;
+  background: var(--bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.3s var(--ease), transform 0.45s var(--ease);
+}
+
+.ek-banner.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.ek[data-layout="bottom-left"] .ek-banner {
+  left: 20px;
+}
+
+.ek[data-layout="bottom-right"] .ek-banner {
+  right: 20px;
+}
+
+.ek-banner__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.ek-banner__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  color: var(--fg);
+  background: var(--surface);
+  border-radius: var(--radius-btn);
+}
+
+.ek-banner__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ek-banner__title {
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+}
+
+.ek-banner__text {
+  color: var(--text);
+}
+
+.ek-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.ek-banner__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: var(--gap);
+}
+
+.ek-banner__actions .ek-btn--ghost,
+.ek-banner__actions--single .ek-btn {
+  grid-column: 1 / -1;
+}
+
+/* Панель внизу: плавающая, с отступами - так она не сливается с футером сайта. */
+
+.ek[data-layout="bar"] .ek-banner {
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  width: auto;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  transform: translateY(24px);
+}
+
+.ek[data-layout="bar"] .ek-banner.is-visible {
+  transform: none;
+}
+
+.ek[data-layout="bar"] .ek-banner__inner {
+  display: flex;
+  align-items: center;
+  gap: 20px 32px;
+}
+
+.ek[data-layout="bar"] .ek-banner__content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ek[data-layout="bar"] .ek-banner__head {
+  margin-bottom: 6px;
+}
+
+.ek[data-layout="bar"] .ek-banner__actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  margin-top: 0;
+}
+
+.ek[data-layout="bar"] .ek-banner__actions .ek-btn--ghost {
+  order: -1;
+}
+
+/* ---------------------------------------------------------------- модалка */
+
+.ek-modal {
+  position: fixed;
+  z-index: calc(var(--z) + 1);
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.ek-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: var(--backdrop);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.ek-modal__panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 560px;
+  max-height: min(760px, calc(100vh - 48px));
+  max-height: min(760px, calc(100dvh - 48px));
+  background: var(--bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  transform: translateY(12px) scale(0.98);
+  transition: opacity 0.25s var(--ease), transform 0.4s var(--ease);
+}
+
+.ek-modal.is-visible .ek-modal__backdrop {
+  opacity: 1;
+}
+
+.ek-modal.is-visible .ek-modal__panel {
+  opacity: 1;
+  transform: none;
+}
+
+.ek-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 16px 0 24px;
+}
+
+.ek-modal__title {
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+}
+
+.ek-modal__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 24px 4px;
+  scrollbar-width: thin;
+}
+
+.ek-modal__intro {
+  color: var(--text);
+}
+
+.ek-modal__body .ek-links {
+  margin-top: 14px;
+}
+
+.ek-modal__footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 16px 24px 24px;
+}
+
+/* -------------------------------------------------------------- категории */
+
+.ek-cats {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.ek-cat {
+  padding: 14px 16px;
+  background: var(--surface);
+  border-radius: var(--radius-inner);
+}
+
+.ek-cat__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ek-cat__title {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--fg);
+}
+
+.ek-cat__desc {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.ek-badge {
+  flex: none;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ek-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.ek-chip {
+  padding: 2px 9px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+/* ------------------------------------------------------- переключатель */
+
+.ek-switch {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  cursor: pointer;
+}
+
+.ek-switch input {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+.ek-switch__track {
+  position: relative;
+  display: block;
+  width: 44px;
+  height: 26px;
+  background: var(--switch-off);
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.ek-switch__thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s var(--ease), background-color 0.2s ease;
+}
+
+.ek-switch input:checked + .ek-switch__track {
+  background: var(--accent);
+}
+
+.ek-switch input:checked + .ek-switch__track .ek-switch__thumb {
+  background: var(--accent-fg);
+  transform: translateX(18px);
+}
+
+.ek-switch input:focus-visible + .ek-switch__track {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------ плавающая кнопка */
+
+.ek-fab {
+  appearance: none;
+  position: fixed;
+  z-index: var(--z);
+  bottom: 20px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  color: var(--fg);
+  background: var(--bg);
+  border: 0;
+  border-radius: 50%;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity 0.25s ease, transform 0.35s var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ek-fab.is-visible {
+  opacity: 0.94;
+  transform: none;
+}
+
+.ek-fab svg {
+  width: 22px;
+  height: 22px;
+}
+
+.ek[data-fab="left"] .ek-fab {
+  left: 20px;
+}
+
+.ek[data-fab="right"] .ek-fab {
+  right: 20px;
+}
+
+/* Плашка прижата к нижнему краю экрана и выезжает из-за него. */
+.ek-fab.ek-fab--tab {
+  bottom: 0;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: calc(100vw - 40px);
+  padding: 6px 14px;
+  padding-bottom: calc(6px + env(safe-area-inset-bottom, 0px));
+  overflow: hidden;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border-radius: var(--radius-btn) var(--radius-btn) 0 0;
+  box-shadow: 0 0 0 1px var(--line-strong), 0 -2px 12px -4px rgba(24, 24, 27, 0.18);
+  transform: translateY(100%);
+}
+
+.ek-fab.ek-fab--tab.is-visible {
+  transform: none;
+}
+
+/* Та же кнопка на месте шорткода: в потоке страницы, с тенью полегче. */
+.ek-page-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--fg);
+  background: var(--bg);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 0 0 1px var(--line-strong), 0 2px 8px -2px rgba(24, 24, 27, 0.16);
+  cursor: pointer;
+  transition: transform 0.2s var(--ease), box-shadow 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ek-page-btn svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+}
+
+.ek-page-btn--text {
+  width: auto;
+  padding: 0 16px 0 12px;
+}
+
+.ek-page-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* На тач-экранах :hover залипает после касания, поэтому только для мыши. */
+@media (hover: hover) {
+  a:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .ek-btn--primary:hover {
+    background: var(--accent);
+    background: color-mix(in srgb, var(--accent) 86%, var(--bg));
+  }
+
+  .ek-btn--secondary:hover {
+    background: var(--surface-hover);
+  }
+
+  .ek-btn--outline:hover,
+  .ek-btn--ghost:hover,
+  .ek-icon-btn:hover {
+    color: var(--fg);
+    background: var(--surface);
+  }
+
+  .ek-fab:hover,
+  .ek-page-btn:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+
+  /* Плашка прижата к краю: приподнятая, она оторвалась бы от него. */
+  .ek-fab.ek-fab--tab:hover {
+    transform: none;
+  }
+}
+
+/* --------------------------------------------------------------- адаптив */
+
+@media (max-width: 640px) {
+  .ek[data-layout] .ek-banner {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    width: auto;
+    max-width: none;
+    padding: 18px;
+  }
+
+  .ek[data-layout="bar"] .ek-banner__inner {
+    display: block;
+  }
+
+  .ek[data-layout="bar"] .ek-banner__actions {
+    display: grid;
+    margin-top: var(--gap);
+  }
+
+  .ek[data-layout="bar"] .ek-banner__actions .ek-btn--ghost {
+    order: 0;
+  }
+
+  .ek-btn {
+    min-height: 44px;
+  }
+
+  /* Окно настроек на телефоне - лист снизу: так до кнопок дотягивается большой палец. */
+  .ek-modal {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .ek-modal__panel {
+    max-width: none;
+    max-height: 92vh;
+    max-height: 92dvh;
+    border-radius: var(--radius) var(--radius) 0 0;
+    transform: translateY(32px);
+  }
+
+  .ek-modal__header {
+    padding: 16px 12px 0 20px;
+  }
+
+  .ek-modal__body {
+    padding: 6px 20px 4px;
+  }
+
+  .ek-modal__footer {
+    padding: 14px 20px 20px;
+    padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .ek-fab {
+    bottom: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .ek-fab.ek-fab--tab {
+    bottom: 0;
+  }
+
+  .ek[data-fab="left"] .ek-fab {
+    left: 12px;
+  }
+
+  .ek[data-fab="right"] .ek-fab {
+    right: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .ek-banner__actions,
+  .ek[data-layout="bar"] .ek-banner__actions,
+  .ek-modal__footer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ek *,
+  .ek *::before,
+  .ek *::after {
+    transition-duration: 1ms !important;
+  }
+}
+
+@media print {
+  .ek {
+    display: none !important;
+  }
+}
